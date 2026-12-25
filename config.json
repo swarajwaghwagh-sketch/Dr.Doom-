@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
-  "botUsername": "MyBot",
+  "serverHost": "dooms.progamer.me",
+  "serverPort": 19132 ,
+  "botUsername": "Dr.Doom",
   "botChunk": 1
 }
